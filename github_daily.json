@@ -1,11 +1,11 @@
 {
-  "name": "ruanyf/weekly",
-  "url": "https://github.com/ruanyf/weekly",
-  "desc": "科技爱好者周刊，每周五发布",
-  "stars": "108,856",
-  "language": "N/A",
-  "today_stars": "72 stars today",
-  "date": "2026-11-27",
+  "name": "krahets/hello-algo",
+  "url": "https://github.com/krahets/hello-algo",
+  "desc": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
+  "stars": "132,804",
+  "language": "Python",
+  "today_stars": "30 stars today",
+  "date": "2026-11-28",
   "source": "zh-daily",
   "source_label": "中文区日榜（中国）",
   "period": "daily"
