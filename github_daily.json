@@ -1,11 +1,11 @@
 {
-  "name": "krahets/hello-algo",
-  "url": "https://github.com/krahets/hello-algo",
-  "desc": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
-  "stars": "132,804",
+  "name": "sngyai/Sequoia-X",
+  "url": "https://github.com/sngyai/Sequoia-X",
+  "desc": "A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书",
+  "stars": "8,929",
   "language": "Python",
-  "today_stars": "30 stars today",
-  "date": "2026-11-28",
+  "today_stars": "20 stars today",
+  "date": "2026-11-29",
   "source": "zh-daily",
   "source_label": "中文区日榜（中国）",
   "period": "daily"
