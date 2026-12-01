@@ -1,11 +1,11 @@
 {
-  "name": "sngyai/Sequoia-X",
-  "url": "https://github.com/sngyai/Sequoia-X",
-  "desc": "A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书",
-  "stars": "8,929",
+  "name": "521xueweihan/HelloGitHub",
+  "url": "https://github.com/521xueweihan/HelloGitHub",
+  "desc": "分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+  "stars": "192,246",
   "language": "Python",
-  "today_stars": "20 stars today",
-  "date": "2026-11-29",
+  "today_stars": "222 stars today",
+  "date": "2026-12-01",
   "source": "zh-daily",
   "source_label": "中文区日榜（中国）",
   "period": "daily"
