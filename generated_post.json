@@ -1,16 +1,16 @@
 {
-  "title": "HelloGitHub 📬 19 万 Star 的开源月刊，每月 28 号准时投喂",
-  "title_clean": "HelloGitHub 19 万 Star 的开源月刊，每月 28 号准时投喂",
-  "summary": "收藏夹里躺着几百个 Star，却一个都没打开过？HelloGitHub 用一份每月 28 号准时更新的月刊，把「有趣、入门级」的开源项目、开源书籍、实战项目和企业级项目整理成可检索的 Markdown 档案，帮你在很短时间里感受到开源的乐趣。",
-  "content": "<p>周五晚上十点，你打开 GitHub Trending，手指飞快划过一屏又一屏仓库名，顺手 star 了 7 个，心满意足地关掉标签页。三个月后再打开收藏夹，你已经想不起来当初为什么 star 它们了——甚至连它们是干什么的都忘了。</p>\n<p>这不是你一个人的问题。GitHub 上的开源项目多到溢出来，但「被发现」和「被真正用起来」之间隔着一道很宽的沟：<strong>项目名看不懂、README 全是英文、不确定它对自己到底有没有用</strong>。对刚入门的人来说这道沟尤其深——他们需要的往往不是「最火的项目」，而是「能看懂、能上手、能跑起来」的项目。</p>\n<p><strong>HelloGitHub</strong> 就是冲着这道沟来的。</p>\n<h2 id=\"what-is-it\">它不是库，是一份会长大的精选清单 📚</h2>\n<p>先厘清一件事：HelloGitHub 不是一个 <code>pip install</code> 就能用的框架，也不是某个能跑起来的工具。它的仓库主体是<strong>内容</strong>——一份长期维护的开源项目推荐清单。它对自己的定位很朴素：</p>\n<blockquote>分享 GitHub 上有趣、入门级的开源项目。<br/>兴趣是最好的老师，HelloGitHub 帮你找到开源的乐趣！</blockquote>\n<p>关键词有两个：<strong>有趣</strong>和<strong>入门级</strong>。这两个词基本决定了它的选品逻辑——不是挑 Star 最多、架构最复杂的项目，而是挑那些「看一眼就想动手试试」的东西。对于被各种高并发、分布式术语劝退过的人来说，这套筛选标准其实相当友好。</p>\n<p>截至目前，这个仓库已经积累了 <strong>19 万+ Star</strong>。一个内容型仓库能走到这个量级，说明「帮人找到合适的开源项目」本身就是个真实且强烈的需求。仓库的主要语言标记为 Python，但它的价值不在于代码，而在于那一份份被整理出来的清单。</p>\n<h2 id=\"monthly-rhythm\">每月 28 号，一场固定的开箱仪式 🗓️</h2>\n<p>HelloGitHub 最鲜明的特征是它的节奏：<strong>每月 28 号</strong>以月刊的形式更新发布。这个固定日期很妙——它把「随便刷一刷」变成了「到点来看一眼」，有点像小时候等杂志出刊。</p>\n<p>每期月刊也不是单一的「项目列表」，README 明确给出了内容构成：</p>\n<ul>\n<li><strong>有趣、入门级的开源项目</strong>——月刊的主菜；</li>\n<li><strong>开源书籍</strong>——适合想系统学习、又不想被付费课程绑架的人；</li>\n<li><strong>实战项目</strong>——拿来动手练手；</li>\n<li><strong>企业级项目</strong>——看看真实世界里的大项目长什么样。</li>\n</ul>\n<p>这四类内容覆盖了从「看个乐子」到「动手练」再到「了解工业界」的完整路径。更实际的一点是，这些内容在仓库里以 Markdown 文件的形式沉淀下来，按期数命名，例如 <code>content/HelloGitHub128.md</code>，README 中用表格列出了从第 128 期往前的历期入口。也就是说，<strong>你不只是收到一份推送，还拿到了一份随时可以翻回去的档案</strong>——今天没兴趣的主题，半年后突然需要时还能搜到。</p>\n<h2 id=\"how-to-read\">三种读法：官网、公众号，和直接 clone 下来 📖</h2>\n<p>README 给出的阅读入口很明确：官网 <code>hellogithub.com</code> 提供更好的阅读体验，公众号则适合在手机上随手翻。但如果你像我一样，喜欢把信息抓到自己手里，直接克隆仓库是更舒服的方式：</p>\n<pre><code class=\"language-bash\">\ngit clone https://github.com/521xueweihan/HelloGitHub.git\ncd HelloGitHub\nls content   # 按期数排列的月刊 Markdown 文件\n</code></pre>\n<p>拉到本地最直接的好处是：全文可搜索、可离线、可以丢进自己的笔记系统里二次整理。对一个常年用 <code>grep</code> 找东西的人来说，一个按主题分好类、按时间排好序的 Markdown 库，效率远高于无休止地刷信息流。你甚至可以只保留自己关心的那几期，做一份私人版的「工具库索引」。</p>\n<h2 id=\"contribute\">它也在找人：推荐与自荐 🤝</h2>\n<p>HelloGitHub 的 README 里有一句很关键的话：欢迎<strong>推荐或自荐</strong>项目，成为 HelloGitHub 的贡献者。这意味着它不是一个封闭的编辑部，而是接受社区输入的。</p>\n<p>对普通开发者来说，这里藏着一个容易被忽略的机会：如果你写了一个小而美的项目，或者发现了一个特别好用、却没什么人知道的工具，「被收录」本身就是一次不错的曝光。当然前提是它符合「有趣、入门级」的调性——重型项目未必是它想要的。</p>\n<p>另一个值得注意的细节是：README 里列出了赞助方，包括 UCloud、OpenIM、OfoxAI、SerpApi、RustFS 等。这类长期更新的内容项目能够持续运转，通常离不开这样的支持。月刊能一期一期做到第 128 期，本身就是一种说服力——做内容最难的不是开始，而是不停。</p>\n<h2 id=\"boundaries\">它适合谁，又不适合谁 ⚖️</h2>\n<p>说点实话。HelloGitHub 解决的是「<strong>去哪找</strong>」和「<strong>找什么样的</strong>」，它不负责「<strong>教你怎么用</strong>」。月刊的定位是导览：它把项目指给你看，但深度的用法、架构、坑，仍然需要你回到项目本身的文档里去挖。</p>\n<p>所以它更适合这几类人：刚接触开源、想找点小项目练手的新人；想了解技术圈在流行什么、又不想被术语淹没的开发者；以及需要给学生或团队准备教学素材、技术选型参考的人。</p>\n<p>反过来，如果你要的是某个具体问题的解决方案，或者需要严谨的性能对比和选型报告，那它帮不上太多忙——它是一本杂志，不是一本手册。另外，README 也注明本作品采用<strong>署名-非商业性使用-禁止演绎 4.0 国际</strong>许可，转载和二次分发前最好先看清条款。</p>\n<p>回到开头那个问题：收藏夹里躺着的那些 Star，缺的从来不是「更多推荐」，而是<strong>一个愿意把它们讲清楚的中间人</strong>。HelloGitHub 做的事，说穿了就是每月 28 号准时出现，告诉你「这几个项目挺有意思，值得花十分钟看看」。在信息过载到麻木的时代，这种克制的节奏，反而成了它最珍贵的部分。🌟</p>",
+  "title": "思绪思维导图 SimpleMindMap：一个库、一个客户端、一组插件 🧠🚀",
+  "title_clean": "思绪思维导图 SimpleMindMap：一个库、一个客户端、一组插件",
+  "summary": "思绪思维导图（SimpleMindMap）是一个不依赖任何框架的 JavaScript 思维导图库，另配基于 Vue2 与 ElementUI 的 Web 应用、桌面客户端以及 Obsidian/uTools 插件。本文从开发痛点出发，梳理它的能力边界、格式互通与选型前必须知道的几件事。",
+  "content": "<p>产品经理在需求文档里加了一行：“详情页里嵌一个思维导图，能拖拽、能改字、能导出 XMind。”你打开日历，默默给这个需求留了三天。真正花时间的往往不是画节点，而是布局、缩放、节点编辑、撤销重做、格式导入导出这一整套“看不见的基础功能”。<strong>思绪思维导图（SimpleMindMap）</strong>想做的，就是直接把这套能自行搭建思维导图的基础功能交给你。</p>\n\n<h2 id=\"pain-point\">🧩 先看痛点：Web 里的“一棵树”为什么难画</h2>\n<p>思维导图看起来只是“一堆方块加连线”，但要在浏览器里做成可编辑的产品，要处理的事情远比想象中多：节点尺寸随文字变化后如何重新布局，兄弟节点怎么对齐，画布如何无限缩放平移，节点上要塞图片、图标、备注、标签甚至数学公式时怎么排版，以及最容易被低估的一环——<strong>格式互通</strong>。用户手里可能是一份 XMind 文件，也可能是 Markdown 大纲或 Excel 表格，进来要能打开，出去要能带走。</p>\n<p>这些事单拎一件都不算难，叠在一起就变成一个季度的排期。SimpleMindMap 的定位非常直接：一个 <code>js</code> 思维导图库，<strong>不依赖任何框架</strong>，可以用来快速完成 Web 思维导图产品的开发。不用先绑定 Vue 或 React，也不用把整个应用改造成它的形状。</p>\n\n<h2 id=\"shapes\">📦 一个名字，却是三种形态</h2>\n<p>这个项目最容易被误解的地方在于：它不只是一个库。README 把边界写得很清楚——项目包含两部分，开源的 JavaScript 库，以及闭源的客户端软件。</p>\n<ul>\n<li><strong>库与 Web 应用</strong>：即仓库中的代码。库是框架无关的 js 库；Web 应用基于这个库 + <code>Vue2.x</code> + <code>ElementUI</code> 开发，支持操作电脑本地文件，既能当在线版思维导图应用使用，也支持自部署和二次开发。</li>\n<li><strong>客户端与插件</strong>：客户端和插件代码不开源，正在积极开发维护中。插件侧目前能看到 Obsidian 插件与 uTools 插件两个入口，后者已上架 uTools 插件应用市场。</li>\n</ul>\n<blockquote>需要注意：README 明确写了库与 Web 部分<strong>目前已停止维护</strong>。文档还在，代码还在，但如果要把它当作长期演进的底座，选型时就要重视这个维护状态。</blockquote>\n\n<h2 id=\"expressiveness\">🌳 表达力：结构和节点是两个维度</h2>\n<p>评估一个思维导图工具，我习惯看两个维度：能画成什么形状，以及一个节点里能装什么。</p>\n<p>结构上，客户端支持思维导图、逻辑结构图、目录组织图、组织结构图、时间轴、鱼骨图、表格等多种类型。同一份内容换一种结构，往往就是“给老板看的版本”和“给自己看的版本”的区别。</p>\n<p>节点内容上，支持添加文本、图片、链接、图标、备注、附件、标签、概要节点、关联线、外框、标记、待办、描述、编号、数学公式。这份清单已经超出“画图”的范畴，更接近一张能承载信息的卡片：待办可以勾，附件可以点，公式可以读，关联线可以表达跨分支的依赖。</p>\n<p>外观方面内置上百个丰富好看的主题，支持自定义主题，也支持 AI 生成主题——“调一个不难看的配色”这件事，做过演示文稿的人都懂。</p>\n\n<h2 id=\"interop\">🔄 进得来、出得去，才是真本事</h2>\n<p>导入支持 XMind、FreeMind、Markdown、Txt、Xlsx；导出支持 PNG、XMind、SVG、PDF、Markdown、Txt、Xlsx、FreeMind、Mermaid、Html。这份清单基本覆盖了思维导图在真实工作流里会流向的每一个地方：汇报要 PNG/PDF，协作要 XMind，文档要 Markdown。</p>\n<p>导出 Mermaid 这点值得单独说：思维导图本质是树，树写成 Mermaid 就能直接进代码仓库和文档系统，图不再是“另存为的一张图片”，而是可以跟着代码一起 review 的文本。仓库 topics 里出现 <code>svg</code>、<code>graph</code>、<code>xmind</code> 这些词，与上面这套能力方向是一致的。</p>\n\n<h2 id=\"client\">🛠️ 客户端里那些“用过就回不去”的细节</h2>\n<p>客户端主打本地化存储、隐私优先，软件无需联网即可使用。功能清单里几个点很实用：历史版本管理、演示模式、大纲编辑、手绘风格、水印、小地图、同级节点对齐、进入指定节点、彩虹线条、节点双向链接、搜索替换。设置层面还能自定义字体、快捷键、右键菜单、图标，并配置图床、AI、WebDAV 云同步。</p>\n<p>平台覆盖 Windows、Mac 及 Linux；语言覆盖简体中文、繁體中文、English、Tiếng Việt、Русский、日本語、한국어、Deutsch、Français、Português。macOS 上如果安装后遇到“不受信任”或“移到垃圾箱”，README 给了一条命令：</p>\n<pre><code class=\"language-shell\">sudo xattr -d com.apple.quarantine /Applications/思绪思维导图.app</code></pre>\n\n<h2 id=\"notes\">⚠️ 选型前的几句实话</h2>\n<ul>\n<li>开源库与 Web 应用<strong>已停止维护</strong>，代码与文档可用，但不宜再期待新特性。</li>\n<li>客户端和插件不开源，属于商业产品那一侧，与开源仓库之间存在明确的边界。</li>\n<li>如果目标是“让 AI 直接产出可交互、可编辑的思维导图 HTML”，作者另有一个配套的技能仓库，思路可以和这里对上。</li>\n<li>Web 端基于 <code>Vue2.x</code> + <code>ElementUI</code> 做二次开发，技术栈要先确认匹配。</li>\n</ul>\n\n<h2 id=\"summary\">💡 总结：它省下的是“重新搭建基础功能”的时间和耐心</h2>\n<p>SimpleMindMap 的价值不在于“又一个思维导图”，而在于它把一棵可编辑的树拆成了几个开发人员能直接采用的零件：一个框架无关的 js 库，一个可自部署的 Web 应用，一套完整的导入导出格式，外加一个功能密度很高的客户端。如果你的需求是“在现有产品里嵌一张能改、能存、能导出的图”，它提供的是起点而不只是成品的终点。</p>\n<p>用之前把维护状态和开源边界看清楚，用起来就会很舒服。毕竟，能把布局和格式互通这两件麻烦事接过去，本身就是在帮你省下时间。</p>",
   "repo_info": {
-    "name": "521xueweihan/HelloGitHub",
-    "url": "https://github.com/521xueweihan/HelloGitHub",
-    "desc": "分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-    "stars": "192,246",
-    "language": "Python",
-    "today_stars": "222 stars today",
-    "date": "2026-12-01",
+    "name": "wanglin2/mind-map",
+    "url": "https://github.com/wanglin2/mind-map",
+    "desc": "SimpleMindMap（思绪思维导图）：一个强大的思维导图。A powerful mind map.",
+    "stars": "13,130",
+    "language": "JavaScript",
+    "today_stars": "10 stars today",
+    "date": "2026-12-02",
     "source": "zh-daily",
     "source_label": "中文区日榜（中国）",
     "period": "daily"
@@ -26,7 +26,9 @@
     "每日推荐",
     "自动发布",
     "自动化",
-    "技术月刊"
+    "思维导图",
+    "JavaScript",
+    "SVG"
   ],
-  "generated_at": "2026-12-01T06:17:05.951175"
+  "generated_at": "2026-12-02T13:22:07.081948"
 }

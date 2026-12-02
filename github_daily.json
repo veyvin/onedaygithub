@@ -1,11 +1,11 @@
 {
-  "name": "521xueweihan/HelloGitHub",
-  "url": "https://github.com/521xueweihan/HelloGitHub",
-  "desc": "分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-  "stars": "192,246",
-  "language": "Python",
-  "today_stars": "222 stars today",
-  "date": "2026-12-01",
+  "name": "wanglin2/mind-map",
+  "url": "https://github.com/wanglin2/mind-map",
+  "desc": "SimpleMindMap（思绪思维导图）：一个强大的思维导图。A powerful mind map.",
+  "stars": "13,130",
+  "language": "JavaScript",
+  "today_stars": "10 stars today",
+  "date": "2026-12-02",
   "source": "zh-daily",
   "source_label": "中文区日榜（中国）",
   "period": "daily"
