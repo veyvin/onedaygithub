@@ -1,18 +1,18 @@
 {
-  "title": "62k Star 的中国独立开发者清单：一张表看懂大家都在做什么 🧭",
-  "title_clean": "62k Star 的中国独立开发者清单：一张表看懂大家都在做什么",
-  "summary": "1c7/chinese-independent-developer 是一个聚合中国独立开发者项目的清单仓库，主版面收录打开即用的网站与 App，另分程序员版、游戏版和往年项目三册。文章从它的目录结构、状态标记、一句话介绍规范和新上榜作品切入，聊聊这份清单为什么值得独立开发者反复翻阅。",
-  "content": "<p>每个做过业余项目的人大概都经历过这样一个时刻：功能写完了，域名买了，上线那晚信心满满，第二天发现访问量是 <code>1</code>——还是自己刷的。于是你会开始好奇一个特别朴素的问题：<strong>别人都在做什么？他们做的东西有人用吗？</strong></p>\n\n<p><code>1c7/chinese-independent-developer</code> 这个仓库就是从这个好奇心开始的。README 里写得很直白：作者作为开发者，比较好奇其他人在做什么业余项目，不管目的是做到盈利、玩票还是试试看，所以特意建了这个库。如今它已经攒下 62,491 个 Star，成了中文独立开发圈子里一份近乎「图鉴」的存在。</p>\n\n<p>它的形式简单到不能再简单：一份 Markdown 列表。但正是这种极简，让它在若干年后依然好用。</p>\n\n<h2 id=\"structure\">主版面 + 三个子版面：一张清单的目录设计 🗂️</h2>\n\n<p>第一眼看上去它像流水账，但仔细读会发现分层做得挺克制。主版面收录的是<strong>打开即用</strong>的产品——网站或者 App，点链接就能上手。这一点在收录标准里写得很清楚：必须是网站或 App，不能是开发者工具，也不能是论坛型网站。</p>\n\n<p>而内容太多之后，仓库把另外三类拆了出去，形成三个子版面：</p>\n\n<ul>\n  <li><strong>程序员版面</strong>：使用需要命令行或写代码的项目</li>\n  <li><strong>游戏版面</strong>：都是游戏</li>\n  <li><strong>2018 ~ 2026 年收录的项目</strong>：项目太多，从主列表单独分出一册</li>\n</ul>\n\n<p>这个拆分其实很有工程味道。<em>「受众打开成本」</em>是分层的核心依据——普通访客默认落在主版面，看到的是能直接点开使用的产品；有折腾能力的开发者再往程序员版面走；时间久远的项目则归档成册，避免主列表被历史条目淹没。一份 README 被当成产品来设计信息架构，这大概就是它能活这么久的原因之一。</p>\n\n<h2 id=\"status\">三种状态标记：把「烂尾」也诚实写出来 ✅⏳❌</h2>\n\n<p>独立开发最不体面的一面，是大量项目做着做着就停了。多数聚合列表会选择性忽略这一点，只留下光鲜的那些。这个仓库没有。</p>\n\n<p>它给每个项目定义了三态：</p>\n\n<ul>\n  <li><code>:clock8:</code> 开发中</li>\n  <li><code>:white_check_mark:</code> 已上线</li>\n  <li><code>:x:</code> 已关闭或缺乏维护</li>\n</ul>\n\n<p>别小看这三个冒号文本。它让读者在点开链接之前就有一个心理预期，也让贡献者在提交时不得不诚实面对自己项目的真实状态。从浏览体验上说，这是一种很轻量的「可信度标注」——不需要额外部署什么服务，Markdown 原生的 emoji 就完成了状态机的工作。</p>\n\n<blockquote>一个列表的价值，往往不在于它收录了多少，而在于它敢不敢把不完美的那些也摆上来。</blockquote>\n\n<h2 id=\"write\">一句话介绍是门手艺：README 里藏着的写作课 ✍️</h2>\n\n<p>仓库里有一段我觉得最值得单独拎出来讲的内容——<strong>怎么写好一句话介绍</strong>。它给了一个非常直接的反例与正例：</p>\n\n<p>❌ <code>AI 视频生成工具</code></p>\n<p>✅ <code>无需剪辑经验，3 步生成竖屏短视频</code></p>\n\n<p>差别在哪？前者是品类名，后者是场景 + 结果。前者读者看完不知道跟自己有什么关系，后者一秒钟就能判断「这是不是我需要的」。仓库还专门链接了一篇贡献指南，鼓励大家认真对待这一行字。</p>\n\n<p>实际提交的格式大致长这样：</p>\n\n<pre><code class=\"language-markdown\">## 你的昵称 - [GitHub](主页链接)\n* :white_check_mark: [产品名](产品链接)：用一句话说清谁在什么场景下解决什么问题\n</code></pre>\n\n<p>这套格式把「作者身份」和「产品入口」绑在一起，谁做的、做什么、现在什么状态，三行之内交代完毕。对独立开发者来说，这其实是一次免费的文案训练——你可能没写过落地页，但你至少要能写出这一行。</p>\n\n<h2 id=\"showcase\">翻一翻新上榜的项目，看看大家在做什么 🔍</h2>\n\n<p>清单里 2026 年 12 月 3 日那批新增条目，挺能代表当下独立开发的几种典型姿态：</p>\n\n<p><strong>一类是把生活里的摩擦做成工具。</strong>比如「阿姨字典」，定位是面向普通家庭的家政信息与免费工具站，明确写了非中介、不抽佣、不卖排名，可以查脱敏在岗阿姨简历与服务历史、重点城市报价、家政工资计算器（含法定三薪与请假扣薪）、面试题库和合同自查清单。它的价值不在技术复杂度，而在于它把一个信息不透明的领域摊开给人看。</p>\n\n<p><strong>一类是把专业需求做窄做深。</strong>「Violin Fingering: Sheet Music」让用户在 iPhone 或 iPad 上读小提琴谱，音符旁直接显示建议用哪根弦、第几指，还能放慢速度反复练同一句。这种需求受众不广，但被击中的那群人几乎没有替代品。</p>\n\n<p><strong>还有大量围绕浏览器和 AI 的效率小工具。</strong>「Lumno」是个命令栏与新标签页扩展，任意网页一个快捷键就能同时搜索标签页、书签和历史记录，支持拼音搜中文、40+ 网站站内搜索和直接问 ChatGPT/DeepSeek 等 AI，走的是免费开源 GPL-3.0、本地处理、无需注册的路线。</p>\n\n<p>此外还有浏览器里的地图动画编辑器 Map Animation Studio、在线 PDF 转 PPTX 的 SlideFromPDF、在本地完成转换不上传文件的 Windows PDF 工具与音频转文字工具、多网盘学习资料检索站「翻盘吧」、双语对照翻译工具「意扣 Equalang」、eSIM 选购导航 youres.im……</p>\n\n<p>把它们排在一起看，你会发现一条共同的线索：<strong>几乎每个项目都对应着一句「我自己被这件事烦过」</strong>。这正是清单最迷人的地方——它不是创业赛道分析，而是一群人对具体麻烦的具体回应。</p>\n\n<h2 id=\"howto\">想让自己的项目上榜？先读一遍收录标准 🛠️</h2>\n\n<p>参与方式非常轻：发 Pull Request 或 Issue 即可。但提交前有几件事值得先对齐：</p>\n\n<ul>\n  <li><strong>先想清楚进哪个版面。</strong>产品是打开即用的网站或 App，走主版面；需要命令行或写代码的，进程序员版面；游戏进游戏版面。</li>\n  <li><strong>确认它符合收录标准。</strong>仓库明确说明，不能是开发者工具或论坛型网站——也就是说，面向普通使用者的成品优先。</li>\n  <li><strong>认真打磨那一行介绍。</strong>把「AI 视频生成工具」换成「无需剪辑经验，3 步生成竖屏短视频」这样的表达，读者才知道这跟自己有没有关系。</li>\n  <li><strong>如实标注状态。</strong>开发中、已上线、已关闭或缺乏维护，三种状态里挑一个，不用美化。</li>\n</ul>\n\n<p>把它当读者看，它是一份持续更新的中文独立产品索引；把它当作者看，它是一块低门槛的展示位。而对更多只是路过的人来说，这个仓库提供的是一种稀缺的参照系：<em>原来还有这么多人在认真地做一些很小、但真实被需要的东西。</em></p>\n\n<p>做产品最难的往往不是写代码，而是判断值不值得做。翻一翻这份清单，你可能找不到答案，但至少能确认——你不是一个人在对着一堆小需求发呆。🧭</p>",
+  "title": "Bitcoin Core 探索记：91,004 颗星背后的那棵 C++ 树 🧭⛓️",
+  "title_clean": "Bitcoin Core 探索记：91,004 颗星背后的那棵 C++ 树",
+  "summary": "打开 bitcoin/bitcoin 仓库，没有安装包、没有一键运行，只有满屏 C++ 和测试目录。本文沿着 README 的线索走一遍：它为什么叫集成/暂存树、如何连接 P2P 网络并完整验证区块、GUI 仓库为何不建议随便 fork，以及 ctest、功能测试与三平台 CI 构成的验证门槛。",
+  "content": "<p>周五晚上，朋友发消息问我：「比特币的代码到底在哪个仓库？」我把 <code>bitcoin/bitcoin</code> 发了过去。两分钟后他回了三个字：「看不懂。」——满屏 C++ 源文件、<code>src/test/</code>、<code>doc/</code> 目录，连一个能双击运行的安装包都没有。这其实很正常：这个仓库压根不是给「下载来用」的人准备的。它自称是一棵 <strong>integration/staging tree</strong>，一棵用来汇聚、构建与验证的树。带着这个疑问，我们把它的枝干从头摸一遍。</p>\n\n<h2 id=\"first-look\">🧭 第一印象：它先把你「请」到官网去了</h2>\n\n<p>README 的第一段几乎没有介绍功能，而是直接把使用者往外送：</p>\n\n<blockquote>For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/.</blockquote>\n\n<p>翻译成人话就是：想马上能用，请去官网下载二进制版本；愿意留下来读源码的，才是这个仓库的读者。文档分流做得如此干脆，在开源项目里其实不常见——很多项目会把「安装」和「开发」混在同一页，结果两边的人都读得难受。</p>\n\n<p>再看仓库的自我定位。它明确写着：<code>master</code> 分支会定期构建和测试，但<strong>不保证完全稳定</strong>；官方稳定版本则是定期从 release 分支打出的 <code>tags</code> 来标识。这句话解决了我朋友的核心困惑：他看到的那一堆代码，是持续演进中的开发主干，自然带着「半成品」的气质。</p>\n\n<p>从仓库的元信息看，主语言是 C++，Topics 是 <code>bitcoin</code>、<code>c-plus-plus</code>、<code>cryptocurrency</code>、<code>cryptography</code>、<code>p2p</code>——五个词，基本把这个项目的技术轮廓画完了。而 91,004 颗 star 说明，愿意在这棵树上停留的人，远比想象中多。</p>\n\n<h2 id=\"what-it-does\">🔗 核心功能：连接、下载、完整验证</h2>\n\n<p>README 对「什么是 Bitcoin Core」的定义短得令人意外：连接比特币点对点网络，下载并<strong>完整验证</strong>区块和交易；此外还包含一个钱包和一个图形界面，这两者都是可选构建的。</p>\n\n<p>短短一句话里有三个值得琢磨的点：</p>\n\n<ul>\n  <li><strong>连接 P2P 网络</strong>——它不是一个客户端去请求某个中心服务器，而是接入一张对等网络。这正好呼应了 Topics 里的 <code>p2p</code>。</li>\n  <li><strong>fully validate</strong>——「完整验证」是关键词。下载只是搬运，验证才是它的立场。</li>\n  <li><strong>可选构建的钱包与界面</strong>——钱包和 GUI 被摆在了「optionally built」的位置，说明核心节点能力与图形交互在设计上是解耦的：不是每个跑它的人都需要界面。</li>\n</ul>\n\n<p>这种描述方式很有参考价值：一句话讲清楚「它和谁通信、它对数据做什么、它额外还能提供什么」，没有形容词，没有性能承诺，也没有版本号。想了解更多细节的人，被明确指向了仓库里的 <code>doc</code> 文件夹。</p>\n\n<h2 id=\"repo-map\">🗺️ 仓库地图：monotree 与那个「别随便 fork」的 GUI 仓库</h2>\n\n<p>README 里有一段容易被划过去的说明，却直接影响贡献者的操作路径：GUI 的开发被放在 <code>bitcoin-core/gui</code> 仓库中进行，它的 <code>master</code> 分支在所有 monotree 仓库里是完全一致的；该仓库不存在 release 分支和 tag，所以<strong>除非是为了开发，请不要 fork 它</strong>。</p>\n\n<p>这段文字透露的是一种「单树多仓」的心智模型：开发主线保持同频（master 一致），界面代码拥有独立的开发场所，而发布这件事统一由 <code>tags</code> 承担。理解了这个分工，很多困惑就自然消解了——比如为什么在 GUI 仓库里找不到「某个稳定版本」的分支，因为那里本来就不放发布产物。</p>\n\n<p>对普通读者来说，这段说明的实际价值是：如果你只想读代码，主仓库就够了；如果你想提交界面相关的改动，先确认改动应该落在哪个仓库，再决定要不要 fork，否则很可能白忙一场。</p>\n\n<h2 id=\"testing\">🧪 测试是这棵树的主旋律</h2>\n\n<p>继续往下读，README 用相当长的篇幅讲测试，而不是讲功能。它强烈鼓励开发者为新代码编写单元测试，也欢迎为旧代码补上单元测试。具体怎么跑，文档给得很直白：</p>\n\n<pre><code class=\"language-bash\">\n# 运行单元测试（前提：构建时未禁用测试）\nctest\n\n# 运行回归与集成测试（需安装 test 依赖，build 为构建目录）\nbuild/test/functional/test_runner.py\n</code></pre>\n\n<p>单元测试走 <code>ctest</code>，回归与集成测试则是一套用 Python 写的测试集，细节分别在 <code>/src/test/README.md</code> 和 <code>/test</code> 目录里。再往外一层是 CI：每个 pull request 都会在 Windows、Linux 和 macOS 上测试，并且<strong>所有 commit 上的 CI 都必须通过才能合并</strong>——理由写得很实在：避免无关的 CI 失败污染后续的新 PR。</p>\n\n<p>最有人情味的一条是手动质量保证（QA）：改动应当由编写者之外的其他人来测试，改动越大、风险越高，这条越重要；如果测试步骤不直观，建议直接在 PR 描述里附上一份测试计划。技术之外，这是一条很朴素的质量共识。</p>\n\n<h2 id=\"contributing\">🤝 贡献与翻译：两条并行的流水线</h2>\n\n<p>想参与的人有清晰的路标：贡献流程写在 <code>CONTRIBUTING.md</code>，面向开发者的实用提示在 <code>doc/developer-notes.md</code>。这两个文件几乎出现在它的每一段开发叙事里，属于「先读再动手」的类型。</p>\n\n<p>翻译则走另一条完全不同的管道：翻译内容和新翻译都提交到 Bitcoin Core 的 Transifex 页面，仓库会定期从 Transifex 拉取并合并进来。README 还特意加了一句加粗提醒：<strong>不接受把翻译改动作为 GitHub pull request 提交</strong>，因为下一次从 Transifex 拉取时会把它们重新覆盖掉。</p>\n\n<p>这条规则初看有点「不近人情」，但想明白就通了：翻译数据是持续同步的外部数据源，如果让它走代码评审流程，两边会互相打架。把「持续同步的数据」和「需要评审的代码」分成两条流水线，是一种很务实的工程判断，也顺带省掉了无数次重复覆盖带来的无效沟通。</p>\n\n<h2 id=\"takeaways\">💡 探索总结：一棵树教给我的几件事</h2>\n\n<p>走完一遍，回到最初那个「看不懂」的感叹，答案其实挺清楚：</p>\n\n<ul>\n  <li><strong>README 可以很短，但入口必须清楚</strong>——想用的去官网，想读的进 doc 文件夹。</li>\n  <li><strong>分支与 tag 的职责要分开</strong>——master 负责演进且不承诺稳定，tag 负责标识稳定版本。</li>\n  <li><strong>质量门槛写进文档</strong>——单元测试、Python 功能测试、三平台 CI 门禁，再加上人工 QA。</li>\n  <li><strong>流程要匹配数据的同步方式</strong>——翻译走 Transifex，代码走 pull request。</li>\n  <li><strong>模块有各自的家</strong>——GUI 单独一个仓库，master 与主仓保持同频。</li>\n</ul>\n\n<p>91,004 颗 star 不是靠罗列功能清单堆出来的。它更像是一个被反复验证的协作系统：每一处改动都要过测试、过 CI、过他人之手。对做基础设施的人来说，这个仓库最值得读的部分，也许不是那些 C++ 源文件，而是 README 里关于流程的那几段话。</p>",
   "repo_info": {
-    "name": "1c7/chinese-independent-developer",
-    "url": "https://github.com/1c7/chinese-independent-developer",
-    "desc": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
-    "stars": "62,491",
-    "language": "Python",
-    "today_stars": "37 stars today",
-    "date": "2026-12-03",
-    "source": "zh-daily",
-    "source_label": "中文区日榜（中国）",
+    "name": "bitcoin/bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "desc": "Bitcoin Core integration/staging tree",
+    "stars": "91,004",
+    "language": "C++",
+    "today_stars": "47 stars today",
+    "date": "2026-12-04",
+    "source": "global-daily",
+    "source_label": "GitHub 全球日榜",
     "period": "daily"
   },
   "categories": [
@@ -26,9 +26,9 @@
     "每日推荐",
     "自动发布",
     "自动化",
-    "独立开发",
-    "开源清单",
-    "产品观察"
+    "Bitcoin",
+    "C++",
+    "P2P"
   ],
-  "generated_at": "2026-12-03T17:37:45.984193"
+  "generated_at": "2026-12-04T22:52:31.557444"
 }
