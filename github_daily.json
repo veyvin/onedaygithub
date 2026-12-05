@@ -1,11 +1,11 @@
 {
-  "name": "bitcoin/bitcoin",
-  "url": "https://github.com/bitcoin/bitcoin",
-  "desc": "Bitcoin Core integration/staging tree",
-  "stars": "91,004",
-  "language": "C++",
-  "today_stars": "47 stars today",
-  "date": "2026-12-04",
+  "name": "Infisical/infisical",
+  "url": "https://github.com/Infisical/infisical",
+  "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+  "stars": "31,917",
+  "language": "TypeScript",
+  "today_stars": "513 stars today",
+  "date": "2026-12-05",
   "source": "global-daily",
   "source_label": "GitHub 全球日榜",
   "period": "daily"
