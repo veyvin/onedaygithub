@@ -1,11 +1,11 @@
 {
-  "name": "Infisical/infisical",
-  "url": "https://github.com/Infisical/infisical",
-  "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-  "stars": "31,917",
-  "language": "TypeScript",
-  "today_stars": "513 stars today",
-  "date": "2026-12-05",
+  "name": "Niko1221/Strata",
+  "url": "https://github.com/Niko1221/Strata",
+  "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+  "stars": "53,664",
+  "language": "C++",
+  "today_stars": "1,171 stars today",
+  "date": "2026-12-06",
   "source": "global-daily",
   "source_label": "GitHub 全球日榜",
   "period": "daily"
