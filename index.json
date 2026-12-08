@@ -1,11 +1,11 @@
 {
-  "name": "Niko1221/Strata",
-  "url": "https://github.com/Niko1221/Strata",
-  "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-  "stars": "53,664",
-  "language": "C++",
-  "today_stars": "1,171 stars today",
-  "date": "2026-12-06",
+  "name": "RinDig/icm-architect",
+  "url": "https://github.com/RinDig/icm-architect",
+  "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "stars": "9,117",
+  "language": "Python",
+  "today_stars": "1,293 stars today",
+  "date": "2026-12-08",
   "source": "global-daily",
   "source_label": "GitHub 全球日榜",
   "period": "daily"
