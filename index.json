@@ -1,11 +1,11 @@
 {
-  "name": "RinDig/icm-architect",
-  "url": "https://github.com/RinDig/icm-architect",
-  "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-  "stars": "9,117",
-  "language": "Python",
-  "today_stars": "1,293 stars today",
-  "date": "2026-12-08",
+  "name": "helm/helm",
+  "url": "https://github.com/helm/helm",
+  "desc": "The Kubernetes Package Manager",
+  "stars": "30,733",
+  "language": "Go",
+  "today_stars": "23 stars today",
+  "date": "2026-12-09",
   "source": "global-daily",
   "source_label": "GitHub 全球日榜",
   "period": "daily"
