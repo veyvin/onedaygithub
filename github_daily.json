@@ -1,11 +1,11 @@
 {
-  "name": "helm/helm",
-  "url": "https://github.com/helm/helm",
-  "desc": "The Kubernetes Package Manager",
-  "stars": "30,733",
-  "language": "Go",
-  "today_stars": "23 stars today",
-  "date": "2026-12-09",
+  "name": "magnitudedev/magnitude",
+  "url": "https://github.com/magnitudedev/magnitude",
+  "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+  "stars": "15,210",
+  "language": "Rust",
+  "today_stars": "1,598 stars today",
+  "date": "2026-12-10",
   "source": "global-daily",
   "source_label": "GitHub 全球日榜",
   "period": "daily"
