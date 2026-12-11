@@ -1,11 +1,11 @@
 {
-  "name": "magnitudedev/magnitude",
-  "url": "https://github.com/magnitudedev/magnitude",
-  "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-  "stars": "15,210",
-  "language": "Rust",
-  "today_stars": "1,598 stars today",
-  "date": "2026-12-10",
+  "name": "langbot-app/LangBot",
+  "url": "https://github.com/langbot-app/LangBot",
+  "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+  "stars": "22,348",
+  "language": "Python",
+  "today_stars": "832 stars today",
+  "date": "2026-12-11",
   "source": "global-daily",
   "source_label": "GitHub 全球日榜",
   "period": "daily"
