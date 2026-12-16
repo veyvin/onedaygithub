@@ -1,11 +1,11 @@
 {
-  "name": "BitterSecurity/Decepticon",
-  "url": "https://github.com/BitterSecurity/Decepticon",
-  "desc": "Autonomous Hacking Agent for Red Team",
-  "stars": "14,682",
-  "language": "Python",
-  "today_stars": "1,689 stars today",
-  "date": "2026-12-15",
+  "name": "horizon-rust/horizon",
+  "url": "https://github.com/horizon-rust/horizon",
+  "desc": "Minecraft 26.3 rewritten in Rust.",
+  "stars": "14,271",
+  "language": "Rust",
+  "today_stars": "1,216 stars today",
+  "date": "2026-12-16",
   "source": "global-daily",
   "source_label": "GitHub 全球日榜",
   "period": "daily"
