@@ -1,11 +1,11 @@
 {
-  "name": "google/GNM",
-  "url": "https://github.com/google/GNM",
-  "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-  "stars": "7,512",
+  "name": "NVIDIA/NOCA",
+  "url": "https://github.com/NVIDIA/NOCA",
+  "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+  "stars": "9,447",
   "language": "Python",
-  "today_stars": "1,839 stars today",
-  "date": "2026-12-22",
+  "today_stars": "2,518 stars today",
+  "date": "2026-12-23",
   "source": "global-daily",
   "source_label": "GitHub 全球日榜",
   "period": "daily"
