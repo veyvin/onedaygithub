@@ -1,11 +1,11 @@
 {
-  "name": "NVIDIA/NOCA",
-  "url": "https://github.com/NVIDIA/NOCA",
-  "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-  "stars": "9,447",
-  "language": "Python",
-  "today_stars": "2,518 stars today",
-  "date": "2026-12-23",
+  "name": "ccch1mneyyy/dsh-Go",
+  "url": "https://github.com/ccch1mneyyy/dsh-Go",
+  "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+  "stars": "77,236",
+  "language": "Dart",
+  "today_stars": "2,386 stars today",
+  "date": "2026-12-25",
   "source": "global-daily",
   "source_label": "GitHub 全球日榜",
   "period": "daily"
