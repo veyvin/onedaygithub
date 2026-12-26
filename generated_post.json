@@ -1,16 +1,16 @@
 {
-  "title": "DSH Go：把编码 Agent 装进口袋，还能遥控电脑 📱🤖",
-  "title_clean": "DSH Go：把编码 Agent 装进口袋，还能遥控电脑",
-  "summary": "DSH Go 是一个面向 DeepSeek Harness 与其他编码 Agent 的跨平台社区客户端。它把多 Agent 切换、SSH 远程连接、Agent Hive 协作和 Live2D 陪伴房间放进同一个入口，让手机也能成为编码任务的控制台。",
-  "content": "<p>写代码时，最让人分心的往往不是报错，而是“等 Agent”。它在终端里跑到一半，弹出一个确认；或者任务在远程机器上，而你已经在路上。DSH Go 想处理的，正是这种被切碎的注意力：把编码 Agent 放进手机，也把手机变成远程电脑的遥控器。</p>\n<h2 id='why-pocket-agent'>为什么编码 Agent 需要一个“口袋入口”</h2>\n<p>用过多个编码 Agent 的人，大概都经历过这样的桌面：窗口里开着 DeepSeek Harness，旁边是 Claude Code，再旁边还有一个 Codex 或 Gemini CLI 会话。它们各有配置、各有历史，切换成本不高，但一旦离开电脑，问题就来了——Agent 需要确认时找不到你，你想发起新任务时又只能凭记忆描述上下文。DSH Go 的定位很明确：它是一个面向 DeepSeek Harness 及其他编码 Agent 的社区客户端，使用 Flutter 构建，覆盖 Android、iOS、HarmonyOS、Windows、macOS、Linux。它把“发起指令、查看过程、处理确认”集中到一个 App 中：手机可以本机运行 DSH，也可以作为远程入口连接自己的电脑。对于经常在通勤路上、会议间隙处理开发任务的人，这种入口比单纯远程桌面更贴近 Agent 工作流。</p>\n<h2 id='one-interface-many-agents'>一个界面，切换不同 Agent</h2>\n<p>DSH Go 的核心体验是“同一 UI 里装下多个 Agent”。你可以在手机上原生聊天使用 DSH，也可以切到 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Goose、Pi，以及自定义 ACP Agent。对经常比较不同模型输出的人来说，这减少了“每换一个工具就重新学一遍界面”的摩擦。另一个实用点是模型通道：API key 只需填写一次，可在兼容的 Agent 之间共享，省得每个工具重复配置。远程连接方面，它支持通过 SSH 连接机器，甚至能连未安装 DSH 的机器；Windows 桌面版安装包还提供扫码配对局域网电脑的方式。实际使用时，可以把常用 Agent 分成两类：本机处理快速查询和小改动，远程主机承担依赖完整的构建、测试或长时间任务。这样既不把所有负担塞进手机，也不用来回切终端。</p>\n<h2 id='agent-hive'>Agent Hive：把多个 Agent 放到一张蜂巢地图</h2>\n<p>当 Agent 从一个变成一群，新的问题是调度。Agent Hive 的设计很直接：把手机、Windows PC、Mac 和 Linux 服务器上的 Agent 放入同一张蜂巢地图；这里没有固定“老板”，每个 Agent 在平等地位上参与。开一个房间后，可以选择 Split，在共享任务板上拆分工作；也可以选择 Think，让每个席位先独立思考。席位带有可配置权限，等待人处理的命令会汇入一个队列，这比在多个会话窗口里找“谁又卡在确认了”要省心。适合的使用场景包括多视角代码审查、故障排查和方案对比：一个 Agent 提出实现，另一个 Agent 挑边界条件，第三个整理结论。不过，Hive 不是“把任务丢进去就自动完成”的魔法。建议从小组开始，把任务板、权限和人工确认点设清楚；让多个 Agent 自由发挥之前，先明确谁负责什么，否则平等协作也可能变成平等地制造噪音。</p>\n<h2 id='companion-room'>陪伴房间与专注模式：工具也可以不那么冰冷</h2>\n<p>DSH Go 的另一部分设计更偏体验。Companion Room 是一个全屏 Live2D 房间，README 明确说其记忆留在手机本地；你可以和她闲聊，也可以请她在电脑上开一个 Hive 房间，并在任务结束时通知你。Porch 提供访问朋友的 companion、交换明信片的社交空间；Whale Island 则是一个 3D 立体场景。对只想写代码的人，Simple mode 可以随时隐藏额外模块，把界面收敛到任务本身。这些设计并不是为了取代任务面板，而是填充开发中真实的空白时间：等构建、等 Agent 跑完、等远程任务返回时，常用入口和提醒可以都待在同一个 App 里。需要留意的是，陪伴类功能会产生本地数据和连接需求，使用前应了解存储与权限边界；涉及远程操作时，仍然要用任务队列和日志来确认结果。把趣味留给等待时间，把严谨留给执行环节。</p>\n<h2 id='install-and-first-launch'>六端安装与首次启动选择</h2>\n<p>安装路径按平台区分。Android 8.0+ 使用 arm64 APK，支持应用内更新；iOS 15.0+ 是未签名 IPA，需要自签，或按 app/ios/README.md 从源码构建；HarmonyOS 7.0 / API 26+ 提供未签名 HAP，需要旁加载。Windows x64 下载 zip 后解压运行，包内含 Node 22 与 VC++ 运行时，可用手机扫码在局域网配对。macOS 13+ 按芯片选择 Apple silicon 或 Intel 的 dmg；构建未经过 Apple 公证，首次启动被阻止后，需要到系统设置的“隐私与安全性”中选择“仍要打开”。Linux x64 提供 AppImage 和 tar.gz：AppImage 适合直接运行，已打包 Node 22 与托盘、密钥运行时库，不要求 libfuse2；tar.gz 解压后可运行其中的 <code>dsh_go</code>，也可选择运行 <code>install-linux.sh</code> 添加应用菜单入口。首次启动会在 This phone、Remote host、Tavern only 之间选择；只远程或只 Tavern 的模式会跳过本地运行时。安装前先确认系统版本和包类型，尤其是自行签名与旁加载的移动端包。</p>\n<h2 id='build-and-boundary'>源码构建与项目边界</h2>\n<p>如果现有包不合需求，可以从源码构建。README 给出了 Android 在 Linux x86_64 上的流程：克隆仓库，进入目录，运行工具链脚本并加载环境，再构建 arm64-v8a 运行时与 APK。iOS 需要 macOS 和 Xcode，先运行 <code>tooling/ios/prepare-engine.sh</code>；Windows、macOS 和 Linux 桌面也分别有构建脚本，细节见 <code>docs/design/desktop.md</code>。需要提前知道边界：DSH Go 是非官方的免费开源社区客户端，基于 DeepSeek Harness；模型请求直接发送到用户配置的供应商，并按该供应商计费。它不提供模型额度，也不代表任何模型厂商。对团队来说，未签名包和非公证构建应由可信渠道分发；对个人来说，SSH 凭据、API key 和远程主机权限要按最小必要原则管理。把这几件事处理清楚，剩下的就是选择一个顺手的入口，让 Agent 在手机上待命，也在需要时回到你的电脑执行任务。</p>\n<pre><code class='language-bash'>\ngit clone https://github.com/ccch1mneyyy/dsh-go.git &amp;&amp; cd dsh-go\nbash tooling/setup-toolchain.sh &amp;&amp; source tooling/env.sh\nbash runtime/build-runtime.sh arm64-v8a\nbash tooling/build-apk.sh -f arm64 --no-companion\n</code></pre>",
+  "title": "📡 Horizon：把新闻雷达做成可编程的编辑流水线 🌅",
+  "title_clean": "Horizon：把新闻雷达做成可编程的编辑流水线",
+  "summary": "Horizon 是一个 Python 编写的 AI 新闻雷达，把 RSS、Hacker News、Reddit、GitHub 等来源汇聚成多语言日报。它用 Profile 定义编辑规则，经评分、阈值过滤、主题去重与配额平衡后生成带背景和讨论的简报，并可通过 CLI 或 MCP 分阶段调用。",
+  "content": "<p>每天早上，信息像潮水一样涌来：RSS 里躺着未读，Hacker News 首页翻了三页，Reddit 收藏夹又多了十几条。真正的问题不是“看不到新闻”，而是“不知道哪几条值得看”。<strong>Horizon</strong> 想解决的就是这件事：它不是又一个阅读器，而是一条可配置的新闻雷达流水线，用 AI 把收集、筛选、去重和成稿串起来。</p>\n<h2 id='profiles-as-editorial-rules'>🧩 把编辑规则从代码里拿出来</h2>\n<p>Horizon 最有意思的设计，是把“编辑判断”从 Python 代码里抽离出来。README 用一句话概括分工：<strong>Profiles 定义编辑处理方式，<code>config.json</code> 保存个人偏好</strong>。换句话说，配置文件负责“我关心什么”，Profile 负责“这类内容该怎么读、怎么评、怎么写”。</p>\n<blockquote>Profile 是一套可复用的编辑规则：什么属于、什么值得保留、以及要写什么。</blockquote>\n<p>仓库内置了 <code>tech-news</code>、<code>tech-blog</code>、<code>finance-news</code>、<code>ai-creator</code>、<code>flightsim-news</code> 等 Profile。它们不是简单的分类标签，而是各自带着评分细则、阈值和输出结构。比如科技新闻更需要“背景、影响、社区讨论”，工程深潜更关心“问题、方案、可迁移的要点”。</p>\n<p>更实用的是，自定义 Profile 不需要改 Python：复制一个 Profile 文件夹，编辑 Markdown 提示词和 JSON block 定义即可。这让编辑策略变成可以版本管理、可以复用、也可以被非后端同学修改的“内容资产”。</p>\n<h2 id='pipeline-stages'>⚙️ 一条流水线，五个动作</h2>\n<p>README 的 “How It Works” 把处理过程说得很清楚：每条采集到的内容先路由到一个 Profile，然后依次经过<strong>评分、阈值过滤、主题去重、配额平衡</strong>，最后被丰富成按 Profile 分组的本地化内容块。整条链路可以通过 CLI 跑完，也可以从 AI 助手经由 MCP 调用单个阶段。</p>\n<p>这条流水线解决的是聚合器最容易被忽视的问题：<em>不是把所有东西都塞给你，而是让不同兴趣都有位置</em>。阈值过滤挡住低分内容，主题去重合并同一事件的重复报道，配额平衡则限制总篇幅以及按类别或 Profile 的配额，避免某个高噪声话题挤占整份简报。</p>\n<pre><code class='language-python'>\n# 概念示意：对应 README 描述的流水线顺序，函数名为表达流程而拟\nfor item in collected_items:\n    profile = route_to_profile(item)\n    score = score_item(item, profile)          # Profile 内的 0–10 评分细则\n    if score >= score_cutoff_for(profile):\n        kept.append((item, profile, score))\nkept = dedupe_by_topic(kept)\nkept = balance_quota(kept, total_limit, per_profile)\nblocks = enrich_to_localized_blocks(kept, grouped_by_profile=True)\n</code></pre>\n<p>最后的丰富阶段不只写摘要。README 提到，摘要、背景、解决方案和要点都可以用普通 Markdown 提示词和 JSON block 定义来定制；必要时还能用 <code>history_search</code> 拉取过往简报的上下文，并补充网络背景和社区讨论。这一步决定了简报是“标题列表”还是“可读的编辑成品”。</p>\n<h2 id='sources-and-channels'>📡 多源采集，多处交付</h2>\n<p>Horizon 把“来源”和“交付”做成了两端可扩展的边界。采集端覆盖 RSS/Atom（可选全文抽取）、Hacker News 高分故事、Reddit 子版块与用户帖子、Telegram 公开频道、Twitter/X 用户时间线、GitHub 用户事件与仓库发布及 Trending、OpenBB 金融公司新闻、GDELT 以及 Google News RSS。不同来源的附加能力也不同：Hacker News 和 Reddit 可以带 top N 评论，Twitter/X 的评论回复只在 Apify 路径提供，关键词搜索也仅支持 Apify。</p>\n<p>这种差异在工程上很重要：不是所有来源都能拿到同样丰富的信号，流水线需要为“没有评论”的内容保留处理路径。Horizon 的做法是在采集阶段保留来源特性，再在 Profile 的评分与丰富阶段决定如何使用这些信号。</p>\n<p>交付端则把同一份简报送到不同阅读场景：生成多语言 Markdown 简报、发布到 GitHub Pages、推送到邮件、微信和 webhook。README 的截图还展示了终端输出、飞书通知、邮件和微信投递。对于个人用户，这意味着“按你已有的习惯读”；对于团队或自建自动化，这些出口又都是可接的。</p>\n<h2 id='cli-and-mcp'>🛠️ CLI 跑全链路，MCP 拆开用</h2>\n<p>Horizon 提供两种使用方式：命令行运行完整流水线，或者从 AI 助手通过 MCP 调用单个阶段。这个设计不只是“多一个接口”，而是把自动化流程拆成了可组合的能力。</p>\n<p>对开发者来说，调 Profile 时最耗时的往往不是读代码，而是确认“哪一步把这条内容挡掉了”。如果只能从头跑到尾，一次阈值调整可能意味着重新跑完整条链路。MCP 的意义在于把路由、评分、过滤、去重、配额等阶段暴露出来，让 AI 助手按需调用其中一个阶段，观察中间结果。README 里也把 MCP 客户端配置单独成文，说明它被当作正式入口，而不是附属脚本。</p>\n<p>CLI 仍然适合定时任务：每天生成中英文简报，发布到 GitHub Pages，或通过 webhook、邮件等渠道推送。两种入口共享同一套 Profile 和配置，避免了“手动调试一套、线上运行另一套”的分裂。</p>\n<p>如果你正在评估是否适合自己，可以先从内置 Profile 跑起，再复制一份改成自己的评分细则；需要调试时，再切到 MCP 分阶段观察。这个渐进路径比一上来就写 Python 插件友好得多。</p>\n<h2 id='design-takeaways'>💡 工程化启发：可解释比黑盒推荐更重要</h2>\n<p>Horizon 不是“用大模型直接总结一堆链接”的极简 demo。它的技术价值在于把编辑流程拆成了可解释、可配置的中间阶段：Profile 决定评分细则，阈值决定什么能留下，去重按主题合并重复报道，配额控制最终篇幅。每一步都有明确职责，也都能单独调整。</p>\n<ul>\n<li><strong>声明式内容结构</strong>：Markdown 提示词和 JSON block 定义让“输出长什么样”成为配置，而不是散落在代码里的字符串拼接。</li>\n<li><strong>规则与偏好分离</strong>：Profile 管编辑处理，<code>config.json</code> 管个人偏好，减少“换个口味就要改代码”的摩擦。</li>\n<li><strong>多源适配的边界感</strong>：不同来源能提供不同信号，流水线在采集后统一处理，而不是假设每个来源都长得一样。</li>\n<li><strong>交付渠道解耦</strong>：同一份内容可以进 GitHub Pages、邮件、微信或 webhook，阅读场景变化不影响内容生成。</li>\n</ul>\n<p>当然，所有这些都建立在“你愿意定义自己的口味”之上。Horizon 提供的是一套可操作的编辑框架，而不是替你做判断的黑盒。对于想认真经营信息输入的人来说，这比多一个新闻聚合器更有意思。</p>",
   "repo_info": {
-    "name": "ccch1mneyyy/dsh-Go",
-    "url": "https://github.com/ccch1mneyyy/dsh-Go",
-    "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-    "stars": "77,236",
-    "language": "Dart",
-    "today_stars": "2,386 stars today",
-    "date": "2026-12-25",
+    "name": "Thysrael/Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "stars": "19,187",
+    "language": "Python",
+    "today_stars": "1,295 stars today",
+    "date": "2026-12-26",
     "source": "global-daily",
     "source_label": "GitHub 全球日榜",
     "period": "daily"
@@ -26,10 +26,10 @@
     "每日推荐",
     "自动发布",
     "自动化",
-    "Go",
-    "AI Agent",
-    "Flutter",
-    "跨平台客户端"
+    "AI",
+    "Python",
+    "新闻聚合",
+    "MCP"
   ],
-  "generated_at": "2026-12-25T17:27:52.438435"
+  "generated_at": "2026-12-26T16:43:35.873664"
 }
